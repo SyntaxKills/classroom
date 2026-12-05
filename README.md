@@ -1,5 +1,4 @@
-CLASSROOM
-Plataforma web interativa de simulados acadêmicos desenvolvida para estudantes do curso de Análise e Desenvolvimento de Sistemas (ADS).
+CLASSROOM.
 ￼ 
 
 📌 Sobre o CLASSROOM
