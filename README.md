@@ -45,3 +45,9 @@ Este repositório está sujeito a atualizações.
     />
   </a>
 </p>
+
+### ⚠️ ATENÇÃO
+
+Para obter um melhor desempenho na AV2, recomendo consultar também os materiais disponíveis no APA, pois o conteúdo apresentado nesta plataforma contempla apenas uma parte das matérias que podem ser abordadas na avaliação final.
+
+```BOA SORTE!```
